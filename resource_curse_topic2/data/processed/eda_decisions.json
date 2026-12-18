@@ -1,0 +1,8 @@
+{
+  "corr_rule_reg": 0.9199,
+  "use_institution_index": true,
+  "institution_terms": [
+    "institution_2000"
+  ],
+  "resource_transform": "level"
+}

@@ -1,0 +1,100 @@
+﻿iso3,country,region,income,민간신용 관측 연도 수(2015–2024),제외 이유
+ABW,Aruba,LCN,HIC,9,"법치 2000, 규제의 질 2000"
+AFG,Afghanistan,MEA,LIC,6,민간신용 2000–2002
+AGO,Angola,SSF,LMC,10,민간신용 2000–2002
+ALB,Albania,ECS,UMC,10,민간신용 2000–2002
+AND,Andorra,ECS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 민간신용 2000–2002"
+ARE,United Arab Emirates,MEA,HIC,7,민간신용 2000–2002
+ARM,Armenia,ECS,UMC,10,민간신용 2000–2002
+ASM,American Samoa,EAS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+AZE,Azerbaijan,ECS,UMC,9,민간신용 2000–2002
+BHR,Bahrain,MEA,HIC,1,민간신용 2015–2024 (6개 연도 미만)
+BHS,"Bahamas, The",LCN,HIC,2,민간신용 2015–2024 (6개 연도 미만)
+BIH,Bosnia and Herzegovina,ECS,UMC,10,민간신용 2000–2002
+BLR,Belarus,ECS,UMC,7,민간신용 2000–2002
+BMU,Bermuda,NAC,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 민간신용 2000–2002"
+BRN,Brunei Darussalam,EAS,HIC,10,민간신용 2000–2002
+CAN,Canada,NAC,HIC,0,민간신용 2015–2024 (6개 연도 미만)
+CHI,Channel Islands,ECS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 1인당 GDP 2000–2002, 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+CMR,Cameroon,SSF,LMC,5,민간신용 2015–2024 (6개 연도 미만)
+CRI,Costa Rica,LCN,HIC,10,민간신용 2000–2002
+CUB,Cuba,LCN,UMC,0,"민간신용 2015–2024 (6개 연도 미만), 민간신용 2000–2002"
+CUW,Curacao,LCN,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 자원의존도 2000–2002, 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+CYM,Cayman Islands,LCN,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 자원의존도 2000–2002, 1인당 GDP 2000–2002, 민간신용 2000–2002"
+DJI,Djibouti,MEA,LMC,10,1인당 GDP 2000–2002
+DOM,Dominican Republic,LCN,UMC,10,민간신용 2000–2002
+ERI,Eritrea,SSF,LIC,0,민간신용 2015–2024 (6개 연도 미만)
+EST,Estonia,ECS,HIC,10,민간신용 2000–2002
+ETH,Ethiopia,SSF,LIC,0,민간신용 2015–2024 (6개 연도 미만)
+FRO,Faroe Islands,ECS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 1인당 GDP 2000–2002, 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+FSM,"Micronesia, Fed. Sts.",EAS,UMC,7,규제의 질 2000
+GAB,Gabon,SSF,UMC,5,민간신용 2015–2024 (6개 연도 미만)
+GEO,Georgia,ECS,UMC,10,민간신용 2000–2002
+GIB,Gibraltar,ECS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 자원의존도 2000–2002, 1인당 GDP 2000–2002, 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+GRL,Greenland,ECS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+GUM,Guam,EAS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+HRV,Croatia,ECS,HIC,10,민간신용 2000–2002
+IDN,Indonesia,EAS,UMC,10,민간신용 2000–2002
+IMN,Isle of Man,ECS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+IRN,"Iran, Islamic Rep.",MEA,UMC,2,민간신용 2015–2024 (6개 연도 미만)
+IRQ,Iraq,MEA,UMC,10,민간신용 2000–2002
+KAZ,Kazakhstan,ECS,UMC,10,민간신용 2000–2002
+KIR,Kiribati,EAS,LMC,0,"민간신용 2015–2024 (6개 연도 미만), 규제의 질 2000, 민간신용 2000–2002"
+KNA,St. Kitts and Nevis,LCN,HIC,10,규제의 질 2000
+LAO,Lao PDR,EAS,LMC,0,민간신용 2015–2024 (6개 연도 미만)
+LBN,Lebanon,MEA,LMC,3,민간신용 2015–2024 (6개 연도 미만)
+LCA,St. Lucia,LCN,UMC,10,규제의 질 2000
+LIE,Liechtenstein,ECS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 1인당 GDP 2000–2002, 민간신용 2000–2002"
+LKA,Sri Lanka,SAS,UMC,5,민간신용 2015–2024 (6개 연도 미만)
+LTU,Lithuania,ECS,HIC,10,민간신용 2000–2002
+LVA,Latvia,ECS,HIC,10,민간신용 2000–2002
+MAF,St. Martin (French part),LCN,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 자원의존도 2000–2002, 1인당 GDP 2000–2002, 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+MAR,Morocco,MEA,LMC,10,민간신용 2000–2002
+MCO,Monaco,ECS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 규제의 질 2000, 민간신용 2000–2002"
+MDA,Moldova,ECS,UMC,10,민간신용 2000–2002
+MDV,Maldives,SAS,UMC,10,민간신용 2000–2002
+MHL,Marshall Islands,EAS,UMC,0,"민간신용 2015–2024 (6개 연도 미만), 규제의 질 2000, 민간신용 2000–2002"
+MKD,North Macedonia,ECS,UMC,10,민간신용 2000–2002
+MLT,Malta,MEA,HIC,10,민간신용 2000–2002
+MNE,Montenegro,ECS,UMC,10,규제의 질 2000
+MNP,Northern Mariana Islands,EAS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+MRT,Mauritania,SSF,LMC,5,"민간신용 2015–2024 (6개 연도 미만), 민간신용 2000–2002"
+NAM,Namibia,SSF,LMC,10,민간신용 2000–2002
+NCL,New Caledonia,EAS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 1인당 GDP 2000–2002, 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+NRU,Naoero,EAS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 자원의존도 2000–2002, 규제의 질 2000, 민간신용 2000–2002"
+NZL,New Zealand,EAS,HIC,10,민간신용 2000–2002
+PAN,Panama,LCN,HIC,10,민간신용 2000–2002
+PLW,Palau,EAS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 규제의 질 2000, 민간신용 2000–2002"
+PNG,Papua New Guinea,EAS,LMC,10,민간신용 2000–2002
+PRI,Puerto Rico (US),LCN,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 민간신용 2000–2002"
+PRK,"Korea, Dem. People's Rep.",EAS,LIC,0,"민간신용 2015–2024 (6개 연도 미만), 자원의존도 2000–2002, 1인당 GDP 2000–2002, 민간신용 2000–2002"
+PYF,French Polynesia,EAS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+SAU,Saudi Arabia,MEA,HIC,3,민간신용 2015–2024 (6개 연도 미만)
+SLB,Solomon Islands,EAS,LMC,10,규제의 질 2000
+SMR,San Marino,ECS,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 규제의 질 2000, 민간신용 2000–2002"
+SOM,"Somalia, Fed. Rep.",SSF,LIC,7,"자원의존도 2000–2002, 민간신용 2000–2002"
+SSD,South Sudan,SSF,LIC,10,"자원의존도 2000–2002, 1인당 GDP 2000–2002, 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+SVK,Slovak Republic,ECS,HIC,10,민간신용 2000–2002
+SVN,Slovenia,ECS,HIC,10,민간신용 2000–2002
+SXM,Sint Maarten (Dutch part),LCN,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 자원의존도 2000–2002, 1인당 GDP 2000–2002, 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+SYC,Seychelles,SSF,HIC,2,민간신용 2015–2024 (6개 연도 미만)
+SYR,Syrian Arab Republic,MEA,LIC,0,민간신용 2015–2024 (6개 연도 미만)
+TCA,Turks and Caicos Islands,LCN,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 1인당 GDP 2000–2002, 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+THA,Thailand,EAS,UMC,10,민간신용 2000–2002
+TJK,Tajikistan,ECS,LMC,9,민간신용 2000–2002
+TKM,Turkmenistan,ECS,UMC,0,"민간신용 2015–2024 (6개 연도 미만), 민간신용 2000–2002"
+TON,Tonga,EAS,UMC,10,규제의 질 2000
+TUR,Turkiye,ECS,UMC,10,민간신용 2000–2002
+TUV,Tuvalu,EAS,UMC,0,"민간신용 2015–2024 (6개 연도 미만), 규제의 질 2000, 민간신용 2000–2002"
+UGA,Uganda,SSF,LIC,10,민간신용 2000–2002
+UKR,Ukraine,ECS,UMC,10,민간신용 2000–2002
+UZB,Uzbekistan,ECS,LMC,10,민간신용 2000–2002
+VCT,St. Vincent and the Grenadines,LCN,UMC,10,규제의 질 2000
+VEN,"Venezuela, RB",LCN,LMC,0,민간신용 2015–2024 (6개 연도 미만)
+VGB,British Virgin Islands,LCN,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 자원의존도 2000–2002, 1인당 GDP 2000–2002, 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+VIR,Virgin Islands (U.S.),LCN,HIC,0,"민간신용 2015–2024 (6개 연도 미만), 법치 2000, 규제의 질 2000, 민간신용 2000–2002"
+VUT,Vanuatu,EAS,LMC,10,규제의 질 2000
+WSM,Samoa,EAS,UMC,10,민간신용 2000–2002
+XKX,Kosovo,ECS,UMC,10,"자원의존도 2000–2002, 1인당 GDP 2000–2002, 규제의 질 2000, 민간신용 2000–2002"
+YEM,"Yemen, Rep.",MEA,LIC,0,민간신용 2015–2024 (6개 연도 미만)
+ZMB,Zambia,SSF,LMC,10,민간신용 2000–2002
